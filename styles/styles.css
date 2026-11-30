@@ -67,7 +67,7 @@ nav {
     color: var(--text);
 }
 
-.nav-links li a:hover {
+.nav-links li a:hover, a:focus {
     color: var(--highlight);
     text-decoration: underline;
 }
@@ -147,7 +147,7 @@ p {
 }
 
 .pbutton:hover,
-.pbutton:focus-visible {
+.pbutton:focus{
     border-color: var(--bg);
     background-color: var(--primary);
     color: var(--bg);
@@ -169,7 +169,7 @@ p {
 }
 
 .sbutton:hover,
-.sbutton:focus-visible {
+.sbutton:focus{
     border-color: var(--bg);
     background-color: var(--secondary);
     color: var(--bg);

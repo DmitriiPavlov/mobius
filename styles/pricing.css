@@ -33,7 +33,7 @@ h3 {
     gap: 1rem;
 }
 
-@media (min-width: 768px) {
+@media (min-width: 820px) {
     nav {
         flex-direction: row;
         justify-content: space-between;
@@ -43,11 +43,12 @@ h3 {
     }
 
     .cards{
-        display:grid;
-        grid-template-columns: repeat(2, 1fr);
-        grid-template-rows: repeat(2, 1fr);
+        display:flex;
+        flex-direction: row;
+        align-items: stretch;
         gap: 2rem;
     }
+
     
 
 
